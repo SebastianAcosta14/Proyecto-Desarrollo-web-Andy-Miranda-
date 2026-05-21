@@ -1,4 +1,4 @@
-/* Variables (Tema Oscuro por defecto) */
+
 :root {
     --bg-color: #000000;
     --text-color: #ffffff;
@@ -7,7 +7,7 @@
     transition: background-color 0.3s, color 0.3s;
 }
 
-/* Variables (Tema Claro) */
+
 .light-theme {
     --bg-color: #ffffff;
     --text-color: #000000;
@@ -28,7 +28,7 @@ body {
     line-height: 1.6;
 }
 
-/* MENÚ FIJO (Requisito de la rúbrica) */
+
 header {
     background-color: var(--accent-color);
     padding: 1rem;
@@ -52,7 +52,7 @@ nav a {
     font-weight: bold;
 }
 
-/* Animación de entrada de página */
+
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(15px); }
     to { opacity: 1; transform: translateY(0); }
@@ -72,7 +72,7 @@ footer {
     color: var(--gray-color);
 }
 
-/* Sistema de tarjetas */
+
 .grid-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -86,17 +86,15 @@ footer {
     background-color: transparent;
 }
 
-/* Mejoras de tipografía */
+
 main h1 { font-size: 3rem; margin-bottom: 20px; }
 main h2 { margin-bottom: 20px; text-align: center; }
 main p { margin-bottom: 15px; color: var(--text-color); opacity: 0.8; }
 
-/* -------------------------------------
-   Componentes Interactivos (Proyectos)
--------------------------------------- */
+
 .slideshow-container { max-width: 600px; margin: auto; }
 
-/* Animación de desvanecimiento para el carrusel */
+
 @keyframes fadeImage {
     from { opacity: 0.4; }
     to { opacity: 1; }
@@ -131,9 +129,7 @@ main p { margin-bottom: 15px; color: var(--text-color); opacity: 0.8; }
     color: var(--bg-color);
 }
 
-/* -------------------------------------
-   Formulario y Contacto
--------------------------------------- */
+
 form { 
     display: flex; 
     flex-direction: column; 
@@ -160,7 +156,7 @@ button[type="submit"] {
     font-weight: bold; 
 }
 
-/* Estilos para el bloque de información de contacto */
+
 .contacto-intro {
     max-width: 600px;
     margin: 0 auto 20px auto;
@@ -179,9 +175,7 @@ button[type="submit"] {
     margin-bottom: 8px;
 }
 
-/* -------------------------------------
-   Botón Modo Claro/Oscuro
--------------------------------------- */
+
 #theme-toggle {
     cursor: pointer;
     background: transparent;
@@ -191,16 +185,14 @@ button[type="submit"] {
     font-size: 0.9rem;
 }
 
-/* -------------------------------------
-   RESPONSIVIDAD (Requisito de la rúbrica)
--------------------------------------- */
+
 @media (max-width: 600px) {
     nav ul {
         flex-direction: column;
         gap: 15px;
     }
     
-    /* Reducir padding lateral para dar espacio al contenido */
+    
     main { 
         padding: 1rem; 
     }
@@ -208,9 +200,9 @@ button[type="submit"] {
     main h1 { font-size: 2rem; }
     main h2 { font-size: 1.5rem; }
 
-    /* Ajustes para Proyectos en móvil */
+    
     .mySlides img {
-        height: 250px; /* Evita que la imagen sea más alta que la pantalla */
+        height: 250px; 
     }
     
     .navigation-controls button {
@@ -218,7 +210,7 @@ button[type="submit"] {
         font-size: 1rem;
     }
 
-    /* Ajustes para Contacto en móvil */
+    
     form {
         width: 100%;
         margin-top: 15px;
